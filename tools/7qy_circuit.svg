@@ -1,0 +1,139 @@
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 800" font-family="Microsoft YaHei,SimHei,Consolas,sans-serif" font-size="12">
+  <rect width="1100" height="800" fill="#fcfcfc"/>
+  <text x="550" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a1a">7qy 双超声波目标跟踪小车 电路图</text>
+  <text x="550" y="46" text-anchor="middle" font-size="10" fill="#888">STM32F103C8T6 + TB6612 + 2×HC-SR04 + MP1584/AMS1117 + 2×2S18650 + 4×直流电机</text>
+  <rect x="320" y="180" width="230" height="540" rx="6" fill="#e3f2fd" stroke="#1565c0" stroke-width="2.5"/>
+  <text x="435.0" y="200" text-anchor="middle" font-size="12" font-weight="bold" fill="#0d47a1">STM32F103C8T6</text>
+  <text x="435.0" y="216" text-anchor="middle" font-size="9" fill="#888">最小系统板 (Blue Pill)</text>
+  <text x="326" y="234" font-size="9" fill="#aaa" >PA0</text>
+  <text x="326" y="250" font-size="9" fill="#aaa" >PA1</text>
+  <text x="326" y="266" font-size="9" fill="#d32f2f" font-weight="bold">PA2  — AIN1</text>
+  <text x="326" y="282" font-size="9" fill="#d32f2f" font-weight="bold">PA3  — AIN2</text>
+  <text x="326" y="298" font-size="9" fill="#d32f2f" font-weight="bold">PA4  — BIN1</text>
+  <text x="326" y="314" font-size="9" fill="#d32f2f" font-weight="bold">PA5  — BIN2</text>
+  <text x="326" y="330" font-size="9" fill="#2e7d32" font-weight="bold">PA6  — Echo_L</text>
+  <text x="326" y="346" font-size="9" fill="#2e7d32" font-weight="bold">PA7  — Echo_R</text>
+  <text x="326" y="362" font-size="9" fill="#aaa" >PA8</text>
+  <text x="326" y="378" font-size="9" fill="#6a1b9a" font-weight="bold">PA9  — TX</text>
+  <text x="326" y="394" font-size="9" fill="#6a1b9a" font-weight="bold">PA10 — RX</text>
+  <text x="326" y="410" font-size="9" fill="#aaa" >PA11</text>
+  <text x="326" y="426" font-size="9" fill="#aaa" >PA12</text>
+  <text x="326" y="442" font-size="9" fill="#888" >PA13 SWDIO</text>
+  <text x="326" y="458" font-size="9" fill="#888" >PA14 SWCLK</text>
+  <text x="326" y="474" font-size="9" fill="#aaa" >PA15</text>
+  <text x="544" y="234" text-anchor="end" font-size="9" fill="#2e7d32" font-weight="bold">PB0  — Trig_L</text>
+  <text x="544" y="250" text-anchor="end" font-size="9" fill="#2e7d32" font-weight="bold">PB1  — Trig_R</text>
+  <text x="544" y="266" text-anchor="end" font-size="9" fill="#aaa" >PB2</text>
+  <text x="544" y="282" text-anchor="end" font-size="9" fill="#aaa" >PB3</text>
+  <text x="544" y="298" text-anchor="end" font-size="9" fill="#aaa" >PB4</text>
+  <text x="544" y="314" text-anchor="end" font-size="9" fill="#aaa" >PB5</text>
+  <text x="544" y="330" text-anchor="end" font-size="9" fill="#aaa" >PB6</text>
+  <text x="544" y="346" text-anchor="end" font-size="9" fill="#aaa" >PB7</text>
+  <text x="544" y="362" text-anchor="end" font-size="9" fill="#aaa" >PB8</text>
+  <text x="544" y="378" text-anchor="end" font-size="9" fill="#aaa" >PB9</text>
+  <text x="544" y="394" text-anchor="end" font-size="9" fill="#aaa" >PB10</text>
+  <text x="544" y="410" text-anchor="end" font-size="9" fill="#aaa" >PB11</text>
+  <text x="544" y="426" text-anchor="end" font-size="9" fill="#aaa" >PB12</text>
+  <text x="544" y="442" text-anchor="end" font-size="9" fill="#1565c0" font-weight="bold">PB13 — PWMA</text>
+  <text x="544" y="458" text-anchor="end" font-size="9" fill="#1565c0" font-weight="bold">PB14 — PWMB</text>
+  <text x="544" y="474" text-anchor="end" font-size="9" fill="#d32f2f" font-weight="bold">PC13 — STBY/LED</text>
+  <text x="544" y="490" text-anchor="end" font-size="9" fill="#aaa" >PC14</text>
+  <text x="544" y="506" text-anchor="end" font-size="9" fill="#aaa" >PC15</text>
+  <text x="435.0" y="522" text-anchor="middle" font-size="8" fill="#888">3.3V — AMS1117输出 / GND — 公共地</text>
+  <rect x="30" y="230" width="160" height="110" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.2"/>
+  <text x="110.0" y="250" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b5e20">HC-SR04 左</text>
+  <text x="110.0" y="266" text-anchor="middle" font-size="9" fill="#888">超声波模块</text>
+  <text x="36" y="278" font-size="9" fill="#f9a825" font-weight="bold">VCC — 5V</text>
+  <text x="36" y="294" font-size="9" fill="#888" >GND — 公共地</text>
+  <text x="36" y="310" font-size="9" fill="#2e7d32" font-weight="bold">Trig ← PB0</text>
+  <text x="36" y="326" font-size="9" fill="#2e7d32" font-weight="bold">Echo → PA6</text>
+  <rect x="30" y="390" width="160" height="110" rx="6" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.2"/>
+  <text x="110.0" y="410" text-anchor="middle" font-size="12" font-weight="bold" fill="#1b5e20">HC-SR04 右</text>
+  <text x="110.0" y="426" text-anchor="middle" font-size="9" fill="#888">超声波模块</text>
+  <text x="36" y="438" font-size="9" fill="#f9a825" font-weight="bold">VCC — 5V</text>
+  <text x="36" y="454" font-size="9" fill="#888" >GND — 公共地</text>
+  <text x="36" y="470" font-size="9" fill="#2e7d32" font-weight="bold">Trig ← PB1</text>
+  <text x="36" y="486" font-size="9" fill="#2e7d32" font-weight="bold">Echo → PA7</text>
+  <rect x="620" y="240" width="200" height="340" rx="6" fill="#fff3e0" stroke="#e65100" stroke-width="2.5"/>
+  <text x="720.0" y="260" text-anchor="middle" font-size="12" font-weight="bold" fill="#bf360c">TB6612FNG</text>
+  <text x="720.0" y="276" text-anchor="middle" font-size="9" fill="#888">电机驱动模块 (红色板)</text>
+  <text x="626" y="288" font-size="9" fill="#d32f2f" >AIN1  ← PA2</text>
+  <text x="626" y="306" font-size="9" fill="#d32f2f" >AIN2  ← PA3</text>
+  <text x="626" y="324" font-size="9" fill="#d32f2f" >BIN1  ← PA4</text>
+  <text x="626" y="342" font-size="9" fill="#d32f2f" >BIN2  ← PA5</text>
+  <text x="626" y="360" font-size="9" fill="#1565c0" >PWMA ← PB13</text>
+  <text x="626" y="378" font-size="9" fill="#1565c0" >PWMB ← PB14</text>
+  <text x="626" y="396" font-size="9" fill="#d32f2f" >STBY ← PC13</text>
+  <text x="626" y="414" font-size="9" fill="#888" >VCC  ← 3.3V</text>
+  <text x="626" y="432" font-size="9" fill="#888" >GND  ← 公共地</text>
+  <text x="626" y="450" font-size="9" fill="#d32f2f" >VM   ← 电池组2 (7.4V)</text>
+  <text x="814" y="288" text-anchor="end" font-size="9" fill="#555" >AO1 → Motor A+</text>
+  <text x="814" y="306" text-anchor="end" font-size="9" fill="#555" >AO2 → Motor A−</text>
+  <text x="814" y="324" text-anchor="end" font-size="9" fill="#555" >BO1 → Motor B+</text>
+  <text x="814" y="342" text-anchor="end" font-size="9" fill="#555" >BO2 → Motor B−</text>
+  <rect x="860" y="190" width="150" height="120" rx="6" fill="#fce4ec" stroke="#d32f2f" stroke-width="1.5"/>
+  <text x="935.0" y="210" text-anchor="middle" font-size="12" font-weight="bold" fill="#b71c1c">电机组 A</text>
+  <text x="935.0" y="226" text-anchor="middle" font-size="9" fill="#888">左前轮 + 左后轮 并联</text>
+  <text x="866" y="242" font-size="9" fill="#d32f2f" font-weight="bold">AO1(+) / AO2(−)</text>
+  <rect x="860" y="350" width="150" height="120" rx="6" fill="#fce4ec" stroke="#d32f2f" stroke-width="1.5"/>
+  <text x="935.0" y="370" text-anchor="middle" font-size="12" font-weight="bold" fill="#b71c1c">电机组 B</text>
+  <text x="935.0" y="386" text-anchor="middle" font-size="9" fill="#888">右前轮 + 右后轮 并联</text>
+  <text x="866" y="402" font-size="9" fill="#d32f2f" font-weight="bold">BO1(+) / BO2(−)</text>
+  <rect x="30" y="520" width="180" height="190" rx="6" fill="#fff8e1" stroke="#f9a825" stroke-width="2.2"/>
+  <text x="120.0" y="540" text-anchor="middle" font-size="12" font-weight="bold" fill="#e65100">电池组 1</text>
+  <text x="120.0" y="556" text-anchor="middle" font-size="9" fill="#888">2×18650 串联 7.4V</text>
+  <text x="36" y="572" font-size="9" fill="#333" font-weight="bold">+7.4V ─→ MP1584 IN</text>
+  <text x="36" y="588" font-size="9" fill="#333" >    └─→ AMS1117 IN</text>
+  <text x="36" y="608" font-size="9" fill="#333" >GND ─── 公共地</text>
+  <rect x="230" y="535" width="80" height="50" rx="6" fill="#fff8e1" stroke="#f9a825" stroke-width="1.5"/>
+  <text x="270.0" y="555" text-anchor="middle" font-size="12" font-weight="bold" fill="#e65100">MP1584</text>
+  <text x="270.0" y="571" text-anchor="middle" font-size="9" fill="#888">5V 降压</text>
+  <text x="224" y="573" text-anchor="end" font-size="9" fill="#f9a825" font-weight="bold">OUT → 5V</text>
+  <rect x="230" y="610" width="80" height="50" rx="6" fill="#fff8e1" stroke="#f9a825" stroke-width="1.5"/>
+  <text x="270.0" y="630" text-anchor="middle" font-size="12" font-weight="bold" fill="#e65100">AMS1117</text>
+  <text x="270.0" y="646" text-anchor="middle" font-size="9" fill="#888">3.3V 降压</text>
+  <text x="224" y="648" text-anchor="end" font-size="9" fill="#f9a825" font-weight="bold">OUT → 3.3V</text>
+  <rect x="30" y="720" width="180" height="60" rx="6" fill="#fff8e1" stroke="#f9a825" stroke-width="2.2"/>
+  <text x="120.0" y="740" text-anchor="middle" font-size="12" font-weight="bold" fill="#e65100">电池组 2</text>
+  <text x="120.0" y="756" text-anchor="middle" font-size="9" fill="#888">2×18650 串联 7.4V → TB6612 VM</text>
+  <rect x="620" y="610" width="200" height="70" rx="6" fill="#e8eaf6" stroke="#5c6bc0" stroke-width="1.5"/>
+  <text x="720.0" y="630" text-anchor="middle" font-size="12" font-weight="bold" fill="#283593">PC13 双功能 (低电平有效)</text>
+  <text x="626" y="648" font-size="9" fill="#d32f2f" font-weight="bold">LOW → LED亮 + TB6612失能 (丢失)</text>
+  <text x="626" y="664" font-size="9" fill="#2e7d32" font-weight="bold">HIGH → LED灭 + TB6612使能 (跟踪)</text>
+  <rect x="30" y="70" width="250" height="95" rx="6" fill="#fff" stroke="#ccc" stroke-width="1"/>
+  <text x="155.0" y="90" text-anchor="middle" font-size="12" font-weight="bold" fill="#1a1a1a">线色图例</text>
+  <line x1="40" y1="90" x2="80" y2="90" stroke="#d32f2f" stroke-width="2" />
+  <text x="88" y="94" font-size="9" fill="#555">方向控制 (AIN1/AIN2/BIN1/BIN2/STBY)</text>
+  <line x1="40" y1="104" x2="80" y2="104" stroke="#1565c0" stroke-width="2" />
+  <text x="88" y="108" font-size="9" fill="#555">PWM 信号 (PB13/T1CH1N, PB14/T1CH2N)</text>
+  <line x1="40" y1="118" x2="80" y2="118" stroke="#2e7d32" stroke-width="2" />
+  <text x="88" y="122" font-size="9" fill="#555">超声波 (Trig输出 / Echo输入)</text>
+  <line x1="40" y1="132" x2="80" y2="132" stroke="#f9a825" stroke-width="2" />
+  <text x="88" y="136" font-size="9" fill="#555">电源线 (5V/3.3V/电池)</text>
+  <line x1="40" y1="146" x2="80" y2="146" stroke="#6a1b9a" stroke-width="2" />
+  <text x="88" y="150" font-size="9" fill="#555">UART 串口 (PA9 TX / PA10 RX)</text>
+  <line x1="40" y1="160" x2="80" y2="160" stroke="#999" stroke-width="2" />
+  <text x="88" y="164" font-size="9" fill="#555">PC13 复用 (STBY + LED) 虚线</text>
+  <line x1="550" y1="234" x2="190" y2="294" stroke="#2e7d32" stroke-width="1" />
+  <line x1="550" y1="250" x2="190" y2="454" stroke="#2e7d32" stroke-width="1" />
+  <line x1="190" y1="310" x2="320" y2="314" stroke="#2e7d32" stroke-width="1" />
+  <line x1="190" y1="470" x2="320" y2="330" stroke="#2e7d32" stroke-width="1" />
+  <line x1="320" y1="266" x2="620" y2="288" stroke="#d32f2f" stroke-width="1" />
+  <line x1="320" y1="282" x2="620" y2="306" stroke="#d32f2f" stroke-width="1" />
+  <line x1="320" y1="298" x2="620" y2="324" stroke="#d32f2f" stroke-width="1" />
+  <line x1="320" y1="314" x2="620" y2="342" stroke="#d32f2f" stroke-width="1" />
+  <line x1="550" y1="442" x2="620" y2="360" stroke="#1565c0" stroke-width="1" />
+  <line x1="550" y1="458" x2="620" y2="378" stroke="#1565c0" stroke-width="1" />
+  <line x1="550" y1="474" x2="620" y2="396" stroke="#d32f2f" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <line x1="820" y1="288" x2="860" y2="242" stroke="#555" stroke-width="1" />
+  <line x1="820" y1="306" x2="860" y2="254" stroke="#555" stroke-width="1" />
+  <line x1="820" y1="324" x2="860" y2="402" stroke="#555" stroke-width="1" />
+  <line x1="820" y1="342" x2="860" y2="414" stroke="#555" stroke-width="1" />
+  <line x1="270" y1="560" x2="30" y2="278" stroke="#f9a825" stroke-width="1.5" />
+  <line x1="270" y1="560" x2="30" y2="438" stroke="#f9a825" stroke-width="1.5" />
+  <line x1="270" y1="635" x2="435.0" y2="720" stroke="#f9a825" stroke-width="1.5" />
+  <line x1="210" y1="572" x2="230" y2="560" stroke="#f9a825" stroke-width="1.5" />
+  <line x1="210" y1="588" x2="230" y2="635" stroke="#f9a825" stroke-width="1.5" />
+  <line x1="210" y1="745" x2="620" y2="468" stroke="#f9a825" stroke-width="1.5" />
+  <text x="570" y="358" font-size="8" fill="#6a1b9a">→ USB-TTL (调试)</text>
+  </svg>
